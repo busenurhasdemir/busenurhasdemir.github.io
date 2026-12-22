@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Busenur Hasdemir — Yazılım Mühendisliği Portfolyosu</title>
+  <meta
+    name="description"
+    content="Busenur Hasdemir — Yazılım Mühendisliği (İngilizce) öğrencisi. Veritabanı tasarımı, derin öğrenme ve mobil uygulama projeleri. Ankara odaklı staj ve kariyer portfolyosu."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23221C18'/%3E%3Ctext x='16' y='45' font-family='Georgia,serif' font-size='38' font-weight='bold' fill='%23FFFDF9'%3Eb%3C/text%3E%3Ccircle cx='46' cy='41' r='5' fill='%23D95732'/%3E%3C/svg%3E"
+  />
+  <script>document.documentElement.classList.add("js-ready");</script>
+
+  <!-- Google Fonts: Full Turkish (latin-ext) Support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,50,400..600;1,9..144,80,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Paper Grain Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Editorial Left Coordinate / Elevation Indicator (Inspired by Reference 1 & 2) -->
+  <aside class="elevation-rail" aria-hidden="true">
+    <div class="elevation-line"></div>
+    <div class="elevation-meta">
+      <span class="elevation-label" id="railLabel">ROTAMIZ</span>
+      <span class="elevation-value" id="railValue">ANKARA · 938 M</span>
+    </div>
+  </aside>
+
+  <!-- Floating Pill Navigation (Inspired by Reference 3 & 4) -->
+  <header class="site-header" id="top">
+    <nav class="pill-nav" aria-label="Ana gezinme">
+      <a href="#top" class="brand-logo" aria-label="Busenur Hasdemir Ana Sayfa">
+        busenur<span class="brand-dot">.</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hakkimda" data-i18n="nav.about">Hakkımda</a></li>
+        <li><a href="#projeler" data-i18n="nav.projects">Projeler</a></li>
+        <li><a href="#yetkinlikler" data-i18n="nav.skills">Yetkinlikler</a></li>
+        <li><a href="#egitim" data-i18n="nav.education">Yolculuk</a></li>
+        <li><a href="#iletisim" data-i18n="nav.contact">İletişim</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="lang-switch"
+          id="langToggle"
+          aria-label="Dili değiştir / Switch language"
+          title="Türkçe / English"
+        >
+          <span class="lang-opt active" data-lang-pill="tr">TR</span>
+          <span class="lang-opt" data-lang-pill="en">EN</span>
+        </button>
+
+        <a
+          href="Busenur_Hasdemir_CV.pdf"
+          target="_blank"
+          rel="noopener"
+          class="btn-pill-dark nav-cv-btn"
+        >
+          <span data-i18n="nav.cv">CV (PDF)</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Menüyü aç"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Dropdown Capsule -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#hakkimda" class="mobile-link" data-i18n="nav.about">Hakkımda</a>
+      <a href="#projeler" class="mobile-link" data-i18n="nav.projects">Projeler</a>
+      <a href="#yetkinlikler" class="mobile-link" data-i18n="nav.skills">Yetkinlikler</a>
+      <a href="#egitim" class="mobile-link" data-i18n="nav.education">Yolculuk</a>
+      <a href="#iletisim" class="mobile-link" data-i18n="nav.contact">İletişim</a>
+      <a href="Busenur_Hasdemir_CV.pdf" target="_blank" rel="noopener" class="mobile-link highlight" data-i18n="nav.cvFull">Özgeçmişi Aç (PDF) ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" data-rail-label="ROTAMIZ" data-rail-value="ANKARA · 938 M">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="sun-glow"></div>
+        <div class="horizon-glow"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="availability-pill reveal">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.badge">Ankara'da yaz stajı ve yazılım ekibi fırsatlarına açığım</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          <span class="title-line" data-i18n="hero.title1">Veriyi anlamlandıran,</span>
+          <span class="title-line">
+            <span data-i18n="hero.title2">sade ve özenli</span>
+            <em class="layered-accent" data-i18n="hero.titleAccent">yazılımlar.</em>
+          </span>
+        </h1>
+
+        <p class="hero-lead reveal" data-i18n="hero.lead">
+          Merhaba, ben <strong>Busenur Hasdemir</strong>. Yazılım Mühendisliği (İngilizce) öğrencisiyim.
+          Python, Java ve SQL odağında veritabanı mimarisi, derin öğrenme ve mobil uygulama projeleri
+          geliştiriyor; mühendislik yolculuğumu <strong>Ankara'da</strong> değer üreten ekiplerle büyütmek istiyorum.
+        </p>
+
+        <div class="hero-cta-group reveal">
+          <a href="#projeler" class="btn-tactile btn-tactile-warm">
+            <span data-i18n="hero.ctaPrimary">Projelerimi İncele</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14" />
+              <path d="m19 12-7 7-7-7" />
+            </svg>
+          </a>
+
+          <button type="button" class="btn-tactile btn-tactile-cream" id="heroCopyEmail" data-email="busehasdemr@gmail.com">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <span id="heroEmailText">busehasdemr@gmail.com</span>
+            <span class="copy-hint" data-i18n="hero.copyHint">Kopyala</span>
+          </button>
+        </div>
+
+        <div class="hero-pillars reveal" aria-label="Odak alanları">
+          <span data-i18n="hero.pillar1">VERİTABANI TASARIMI</span>
+          <span class="pillar-sep" aria-hidden="true">·</span>
+          <span data-i18n="hero.pillar2">DERİN ÖĞRENME</span>
+          <span class="pillar-sep" aria-hidden="true">·</span>
+          <span data-i18n="hero.pillar3">NESNE YÖNELİMLİ MİMARİ</span>
+        </div>
+      </div>
+
+      <div class="container hero-footer-bar">
+        <span class="mono-meta" data-i18n="hero.meta">
+          BUSENUR HASDEMİR · YAZILIM MÜHENDİSLİĞİ (İNGİLİZCE) · ANKARA &amp; MUĞLA
+        </span>
+        <a href="#hakkimda" class="scroll-cue">
+          <span data-i18n="hero.scroll">KAYDIR</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT & ANKARA FOCUS SECTION -->
+    <section id="hakkimda" class="section about-section" data-rail-label="HİKAYEM" data-rail-value="ANKARA ↔ MUĞLA">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <span class="section-eyebrow" data-i18n="about.eyebrow">MERHABA · TANIŞALIM</span>
+            <h2 class="section-heading" data-i18n="about.heading">
+              Analitik temeli ekip ruhuyla birleştiren bir mühendislik yolculuğu.
+            </h2>
+            <p class="body-text" data-i18n="about.p1">
+              Lise eğitimimi Ankara'da <strong>Hasanaoğlan Atatürk Fen Lisesi</strong>'nde tamamladıktan sonra,
+              <strong>Muğla Sıtkı Koçman Üniversitesi Yazılım Mühendisliği (%100 İngilizce)</strong> bölümünde
+              yazılımın temellerini derinleştirmeye başladım.
+            </p>
+            <p class="body-text" data-i18n="about.p2">
+               Büyük ölçekli bir veri setini anlamlı tablolara ve sorgulara dönüştürmeyi de, bir derin öğrenme
+              modelini kameradan canlı tahmin yapacak hale getirmeyi de aynı merakla seviyorum. Ekip içinde
+              sorumluluk alan, temiz kod ve düzenli dokümantasyona önem veren bir çalışma alışkanlığım var.
+            </p>
+
+            <div class="quick-links-row">
+              <a href="https://github.com/busenurhasdemir" target="_blank" rel="noopener" class="social-chip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+                </svg>
+                <span>github.com/busenurhasdemir</span>
+              </a>
+              <a href="https://linkedin.com/in/busenurhasdemir" target="_blank" rel="noopener" class="social-chip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
+                <span>linkedin.com/in/busenurhasdemir</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="about-desk-cards reveal">
+            <!-- Warm Sticky Note Card (Inspired by edgedrop desk note) -->
+            <div class="warm-note-card">
+              <div class="note-pin" aria-hidden="true"></div>
+              <span class="handwritten-tag" data-i18n="about.noteTag">Ankara notu ✦</span>
+              <p class="note-body" data-i18n="about.noteBody">
+                Yaz stajımı ve mezuniyet sonrası kariyerimi <strong>Ankara'da</strong> planlıyorum.
+                Yüz yüze veya hibrit çalışan teknoloji ekiplerinde gerçek projelere katkı sağlamaya hazırım.
+              </p>
+              <div class="note-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span data-i18n="about.noteLoc">Ankara (Tercih Edilen) · Muğla (Üniversite)</span>
+              </div>
+            </div>
+
+            <!-- 3 Clean Highlights Grid -->
+            <div class="mini-highlights">
+              <div class="mini-card">
+                <span class="mini-label" data-i18n="about.stat1Label">EĞİTİM DİLİ</span>
+                <strong class="mini-val" data-i18n="about.stat1Val">%100 İngilizce</strong>
+                <span class="mini-sub" data-i18n="about.stat1Sub">B2 Hazırlık Sertifikası</span>
+              </div>
+              <div class="mini-card">
+                <span class="mini-label" data-i18n="about.stat2Label">ANA ODAK</span>
+                <strong class="mini-val" data-i18n="about.stat2Val">Veri, Backend &amp; AI</strong>
+                <span class="mini-sub" data-i18n="about.stat2Sub">Python · Java · SQL</span>
+              </div>
+              <div class="mini-card">
+                <span class="mini-label" data-i18n="about.stat3Label">İŞ BİRLİĞİ</span>
+                <strong class="mini-val" data-i18n="about.stat3Val">Ekip &amp; Git Kültürü</strong>
+                <span class="mini-sub" data-i18n="about.stat3Sub">Aktif takım oyuncusu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION (Inspired by Reference 4: Big Subtle Number Watermark + Clean Preview Window) -->
+    <section id="projeler" class="section projects-section" data-rail-label="SEÇİLİ İŞLER" data-rail-value="03 PROJE">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow" data-i18n="projects.eyebrow">SEÇİLİ PROJELER</span>
+            <h2 class="section-heading" data-i18n="projects.heading">Üzerinde çalıştığım projeler.</h2>
+          </div>
+
+          <div class="filter-pills" role="tablist" aria-label="Proje kategorileri">
+            <button type="button" class="filter-pill active" data-filter="all" data-i18n="projects.filterAll">Tümü (3)</button>
+            <button type="button" class="filter-pill" data-filter="data" data-i18n="projects.filterData">Veritabanı &amp; SQL</button>
+            <button type="button" class="filter-pill" data-filter="ai" data-i18n="projects.filterAi">Derin Öğrenme</button>
+            <button type="button" class="filter-pill" data-filter="mobile" data-i18n="projects.filterMobile">Mobil &amp; Ekip</button>
+          </div>
+        </div>
+
+        <div class="projects-stack">
+          <!-- PROJECT 01: Food.com Database Design -->
+          <article class="project-showcase reveal" data-category="data">
+            <div class="project-info">
+              <div class="watermark-num" aria-hidden="true">1</div>
+              <span class="project-kicker" data-i18n="p1.kicker">VERİTABANI MİMARİSİ &amp; VERİ İŞLEME</span>
+              <h3 class="project-title" data-i18n="p1.title">Food.com Tarif Veritabanı Tasarımı</h3>
+              <p class="project-desc" data-i18n="p1.desc">
+                500 binden fazla tarif ve 1,4 milyon kullanıcı yorumunu kapsayan büyük ölçekli Kaggle veri seti
+                üzerinde uçtan uca normalize edilmiş ilişkisel MySQL veritabanı mimarisi.
+              </p>
+
+              <ul class="project-bullets">
+                <li data-i18n="p1.b1">Veri bütünlüğünü koruyan normalize tablo yapısı ve detaylı EER diyagramı tasarladım.</li>
+                <li data-i18n="p1.b2">JOIN, gruplama ve filtreleme içeren <strong>12 SQL sorgusu</strong>, <strong>3 view</strong> ve <strong>4 stored procedure</strong> geliştirdim.</li>
+                <li data-i18n="p1.b3">Ekiple birlikte ham verinin Python ile temizlenmesinde ve teknik raporlamada görev aldım.</li>
+              </ul>
+
+              <div class="tech-tags">
+                <span>MySQL</span>
+                <span>SQL</span>
+                <span>Python</span>
+                <span>EER Modelleme</span>
+                <span>Veri Temizleme</span>
+              </div>
+            </div>
+
+            <div class="project-visual">
+              <div class="preview-stage stage-terracotta">
+                <div class="window-card">
+                  <div class="window-topbar">
+                    <div class="win-dots" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <span class="win-title">foodcom_schema_explorer.sql</span>
+                    <div class="win-tabs" role="tablist" aria-label="Veritabanı önizleme görünümü">
+                      <button type="button" class="win-tab active" data-db-tab="schema" data-i18n="p1.tabSchema">EER Şema</button>
+                      <button type="button" class="win-tab" data-db-tab="queries" data-i18n="p1.tabSql">SQL Özeti</button>
+                    </div>
+                  </div>
+
+                  <!-- Tab 1: Schema Diagram -->
+                  <div class="window-body" id="dbPanelSchema">
+                    <div class="schema-metrics">
+                      <div class="s-metric">
+                        <strong>500K+</strong>
+                        <span data-i18n="p1.m1">Tarif Kaydı</span>
+                      </div>
+                      <div class="s-metric">
+                        <strong>1.4M+</strong>
+                        <span data-i18n="p1.m2">Kullanıcı Yorumu</span>
+                      </div>
+                      <div class="s-metric">
+                        <strong>3NF</strong>
+                        <span data-i18n="p1.m3">Normalizasyon</span>
+                      </div>
+                    </div>
+
+                    <div class="eer-grid">
+                      <div class="eer-node">
+                        <div class="eer-head">recipes</div>
+                        <ul>
+                          <li><span class="pk">PK</span> recipe_id</li>
+                          <li>name, minutes</li>
+                          <li><span class="fk">FK</span> contributor_id</li>
+                          <li>nutrition_norm</li>
+                        </ul>
+                      </div>
+
+                      <div class="eer-connector" aria-hidden="true">
+                        <span>1 ── N</span>
+                      </div>
+
+                      <div class="eer-node">
+                        <div class="eer-head">interactions</div>
+                        <ul>
+                          <li><span class="pk">PK</span> review_id</li>
+                          <li><span class="fk">FK</span> recipe_id</li>
+                          <li><span class="fk">FK</span> user_id</li>
+                          <li>rating, review_date</li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="pipeline-strip">
+                      <span class="pipe-badge">12 SQL Query</span>
+                      <span class="pipe-badge">3 Views</span>
+                      <span class="pipe-badge">4 Stored Procedures</span>
+                    </div>
+                  </div>
+
+                  <!-- Tab 2: SQL Summary -->
+                  <div class="window-body" id="dbPanelQueries" hidden>
+                    <pre class="code-preview"><code><span class="c-comment">-- Stored Procedure &amp; Analitik View Örneği</span>
+<span class="c-kw">CREATE VIEW</span> vw_top_rated_recipes <span class="c-kw">AS</span>
+<span class="c-kw">SELECT</span> r.recipe_id, r.name,
+       <span class="c-fn">COUNT</span>(i.review_id) <span class="c-kw">AS</span> review_count,
+       <span class="c-fn">ROUND</span>(<span class="c-fn">AVG</span>(i.rating), 2) <span class="c-kw">AS</span> avg_score
+<span class="c-kw">FROM</span> recipes r
+<span class="c-kw">JOIN</span> interactions i <span class="c-kw">ON</span> r.recipe_id = i.recipe_id
+<span class="c-kw">GROUP BY</span> r.recipe_id
+<span class="c-kw">HAVING</span> review_count &gt;= 25;</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: Facial Emotion Recognition -->
+          <article class="project-showcase reveal" data-category="ai">
+            <div class="project-info">
+              <div class="watermark-num" aria-hidden="true">2</div>
+              <span class="project-kicker" data-i18n="p2.kicker">DERİN ÖĞRENME &amp; BİLGİSAYARLI GÖRÜ</span>
+              <h3 class="project-title" data-i18n="p2.title">Yüz İfadesi ile Duygu Tanıma</h3>
+              <p class="project-desc" data-i18n="p2.desc">
+                Transfer öğrenme (MobileNetV2) ve dengelenmiş yüz ifadesi veri seti kullanarak fotoğraflardan
+                ve canlı kamera görüntüsünden duygu sınıflandırması yapan derin öğrenme projesi.
+              </p>
+
+              <ul class="project-bullets">
+                <li data-i18n="p2.b1">Kaggle veri setindeki <em>happy</em>, <em>neutral</em> ve <em>angry</em> sınıflarını eşitleyerek (veri dengeleme) <strong>%80 eğitim / %20 doğrulama</strong> olarak yapılandırdım.</li>
+                <li data-i18n="p2.b2"><strong>MobileNetV2</strong> mimarisi üzerinde transfer learning ve fine-tuning adımlarıyla modeli eğittim.</li>
+                <li data-i18n="p2.b3">Kamerayla çekilen fotoğraftan anlık duygu tahmini gerçekleştiren canlı test modülü ekledim.</li>
+              </ul>
+
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>TensorFlow</span>
+                <span>Keras</span>
+                <span>MobileNetV2</span>
+                <span>Transfer Learning</span>
+              </div>
+            </div>
+
+            <div class="project-visual">
+              <div class="preview-stage stage-amber">
+                <div class="window-card">
+                  <div class="window-topbar">
+                    <div class="win-dots" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <span class="win-title">mobilenetv2_live_test.py</span>
+                    <span class="win-chip">80% Train · 20% Val</span>
+                  </div>
+
+                  <div class="window-body">
+                    <div class="emotion-demo-header">
+                      <span class="demo-caption" data-i18n="p2.demoPrompt">Sınıf tahmin simülasyonu:</span>
+                      <div class="emotion-selector" role="group" aria-label="Duygu sınıfı seç">
+                        <button type="button" class="emo-btn active" data-emo="happy">Happy 😊</button>
+                        <button type="button" class="emo-btn" data-emo="neutral">Neutral 😐</button>
+                        <button type="button" class="emo-btn" data-emo="angry">Angry 😠</button>
+                      </div>
+                    </div>
+
+                    <div class="confidence-bars">
+                      <div class="conf-row">
+                        <div class="conf-label">
+                          <span>happy</span>
+                          <strong id="valHappy">86%</strong>
+                        </div>
+                        <div class="conf-track"><div class="conf-fill fill-terracotta" id="barHappy" style="width: 86%"></div></div>
+                      </div>
+                      <div class="conf-row">
+                        <div class="conf-label">
+                          <span>neutral</span>
+                          <strong id="valNeutral">10%</strong>
+                        </div>
+                        <div class="conf-track"><div class="conf-fill fill-amber" id="barNeutral" style="width: 10%"></div></div>
+                      </div>
+                      <div class="conf-row">
+                        <div class="conf-label">
+                          <span>angry</span>
+                          <strong id="valAngry">4%</strong>
+                        </div>
+                        <div class="conf-track"><div class="conf-fill fill-sage" id="barAngry" style="width: 4%"></div></div>
+                      </div>
+                    </div>
+
+                    <div class="ml-flow">
+                      <span data-i18n="p2.step1">1. Veri Dengeleme</span>
+                      <span aria-hidden="true">→</span>
+                      <span data-i18n="p2.step2">2. Fine-Tuning</span>
+                      <span aria-hidden="true">→</span>
+                      <span data-i18n="p2.step3">3. Kamera Testi</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 03: CoachingApp -->
+          <article class="project-showcase reveal" data-category="mobile">
+            <div class="project-info">
+              <div class="watermark-num" aria-hidden="true">3</div>
+              <span class="project-kicker" data-i18n="p3.kicker">MOBİL UYGULAMA &amp; EKİP GELİŞTİRME</span>
+              <h3 class="project-title" data-i18n="p3.title">CoachingApp — Antrenör-Öğrenci Eşleştirme</h3>
+              <p class="project-desc" data-i18n="p3.desc">
+                Antrenörler ile öğrencileri hedeflerine göre bir araya getiren, ekip iş birliği ve bulut
+                altyapısıyla geliştirilmiş çapraz platform mobil uygulama prototipi.
+              </p>
+
+              <ul class="project-bullets">
+                <li data-i18n="p3.b1">Ekip arkadaşlarımla birlikte kullanıcı akışlarını ve mobil arayüz prototipini <strong>Flutter</strong> ve <strong>Dart</strong> ile geliştirdim.</li>
+                <li data-i18n="p3.b2">Kullanıcı yönetimi ve veri senkronizasyonu için uygulamaya <strong>Firebase</strong> altyapısını entegre ettik.</li>
+                <li data-i18n="p3.b3"><strong>Git ve GitHub</strong> üzerinden görev paylaşımı, branch akışı ve sürüm kontrolüyle uyumlu bir ekip süreci yürüttük.</li>
+              </ul>
+
+              <div class="tech-tags">
+                <span>Flutter</span>
+                <span>Dart</span>
+                <span>Firebase</span>
+                <span>Git / GitHub</span>
+                <span>Takım Çalışması</span>
+              </div>
+            </div>
+
+            <div class="project-visual">
+              <div class="preview-stage stage-sage">
+                <div class="mobile-frame-card">
+                  <div class="phone-notch" aria-hidden="true"></div>
+                  <div class="app-header-row">
+                    <div>
+                      <span class="app-greeting" data-i18n="p3.appSub">Eşleşme Prototipi</span>
+                      <h4 class="app-name">CoachingApp</h4>
+                    </div>
+                    <span class="firebase-pill">Firebase Sync</span>
+                  </div>
+
+                  <div class="coach-card-mock">
+                    <div class="coach-avatar">AK</div>
+                    <div class="coach-details">
+                      <strong data-i18n="p3.coachRole">Performans &amp; Gelişim Koçu</strong>
+                      <span data-i18n="p3.coachMeta">Ankara · Birebir &amp; Online Program</span>
+                    </div>
+                    <span class="match-tag" data-i18n="p3.matched">Eşleşti</span>
+                  </div>
+
+                  <div class="coach-card-mock subtle">
+                    <div class="coach-avatar alt">ED</div>
+                    <div class="coach-details">
+                      <strong data-i18n="p3.studentRole">Öğrenci Hedef Takibi</strong>
+                      <span data-i18n="p3.studentMeta">Haftalık plan &amp; geri bildirim akışı</span>
+                    </div>
+                  </div>
+
+                  <div class="git-collab-bar">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="18" cy="18" r="3" />
+                      <circle cx="6" cy="6" r="3" />
+                      <path d="M6 21V9a9 9 0 0 0 9 9" />
+                    </svg>
+                    <span data-i18n="p3.gitFlow">Flutter UI · Firebase Backend · GitHub Ekip Akışı</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="yetkinlikler" class="section skills-section" data-rail-label="YETKİNLİKLER" data-rail-value="KOD &amp; MİMARİ">
+      <div class="container">
+        <div class="section-intro reveal">
+          <span class="section-eyebrow" data-i18n="skills.eyebrow">TEKNİK ARAÇ KUTUSU</span>
+          <h2 class="section-heading" data-i18n="skills.heading">Kullandığım diller, kavramlar ve araçlar.</h2>
+        </div>
+
+        <div class="skills-bento">
+          <div class="skill-box reveal">
+            <div class="skill-icon" aria-hidden="true">{ }</div>
+            <h3 data-i18n="skills.cat1">Programlama Dilleri</h3>
+            <p data-i18n="skills.cat1Desc">Algoritma geliştirme, veri işleme, nesne yönelimli uygulama ve sorgulama dilleri.</p>
+            <div class="chip-cloud">
+              <span>Python</span>
+              <span>Java</span>
+              <span>SQL</span>
+              <span>C</span>
+              <span>Dart</span>
+            </div>
+          </div>
+
+          <div class="skill-box reveal">
+            <div class="skill-icon" aria-hidden="true">◇</div>
+            <h3 data-i18n="skills.cat2">Mühendislik Kavramları</h3>
+            <p data-i18n="skills.cat2Desc">Sürdürülebilir, okunabilir ve ölçeklenebilir yazılım tasarımının yapı taşları.</p>
+            <div class="chip-cloud">
+              <span data-i18n="skills.oop">Nesne Yönelimli Programlama (OOP)</span>
+              <span data-i18n="skills.ds">Veri Yapıları</span>
+              <span data-i18n="skills.dp">Yazılım Tasarım Desenleri</span>
+              <span data-i18n="skills.db">İlişkisel Veritabanı &amp; EER</span>
+            </div>
+          </div>
+
+          <div class="skill-box reveal">
+            <div class="skill-icon" aria-hidden="true">⚙</div>
+            <h3 data-i18n="skills.cat3">Araçlar &amp; Teknolojiler</h3>
+            <p data-i18n="skills.cat3Desc">Veritabanı yönetiminden derin öğrenme ve mobil prototiplemeye uzanan çalışma ortamım.</p>
+            <div class="chip-cloud">
+              <span>MySQL</span>
+              <span>TensorFlow &amp; Keras</span>
+              <span>MobileNetV2</span>
+              <span>Flutter</span>
+              <span>Firebase</span>
+              <span>Git &amp; GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-box reveal">
+            <div class="skill-icon" aria-hidden="true">✦</div>
+            <h3 data-i18n="skills.cat4">İletişim &amp; Çalışma Yaklaşımı</h3>
+            <p data-i18n="skills.cat4Desc">Ekip projelerinde birlikte üretmeyi kolaylaştıran sosyal ve dilsel yetkinlikler.</p>
+            <div class="chip-cloud">
+              <span data-i18n="skills.soft1">Takım Çalışması</span>
+              <span data-i18n="skills.soft2">Problem Çözme</span>
+              <span data-i18n="skills.soft3">Analitik Düşünme</span>
+              <span data-i18n="skills.langTr">Türkçe (Anadil)</span>
+              <span data-i18n="skills.langEn">İngilizce (B2 · Teknik Dokümantasyon)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATES SECTION -->
+    <section id="egitim" class="section journey-section" data-rail-label="EĞİTİM" data-rail-value="2017 — HALEN">
+      <div class="container">
+        <div class="journey-grid">
+          <div class="education-col reveal">
+            <span class="section-eyebrow" data-i18n="edu.eyebrow">AKADEMİK YOLCULUK</span>
+            <h2 class="section-heading" data-i18n="edu.heading">Eğitim geçmişim.</h2>
+
+            <div class="timeline">
+              <div class="timeline-item current">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date" data-i18n="edu.uDate">2023 – Halen</span>
+                  <h3 class="timeline-title" data-i18n="edu.uTitle">Muğla Sıtkı Koçman Üniversitesi</h3>
+                  <p class="timeline-sub" data-i18n="edu.uSub">Yazılım Mühendisliği, Lisans (İngilizce)</p>
+                  <div class="course-pills">
+                    <span data-i18n="edu.c1">Veri Yapıları</span>
+                    <span data-i18n="edu.c2">Nesne Yönelimli Programlama</span>
+                    <span data-i18n="edu.c3">Yazılım Tasarım Desenleri</span>
+                    <span data-i18n="edu.c4">Veritabanı Yönetimi</span>
+                    <span data-i18n="edu.c5">C Programlama</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2017 – 2021</span>
+                  <h3 class="timeline-title">Hasanaoğlan Atatürk Fen Lisesi</h3>
+                  <p class="timeline-sub" data-i18n="edu.hsSub">Ankara · Fen Lisesi Eğitimi</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-col reveal">
+            <span class="section-eyebrow" data-i18n="cert.eyebrow">SERTİFİKALAR &amp; DİL</span>
+            <h2 class="section-heading" data-i18n="cert.heading">Tamamlanan belgeler.</h2>
+
+            <div class="cert-cards">
+              <div class="cert-card">
+                <div class="cert-badge">JAVA</div>
+                <div>
+                  <h3 data-i18n="cert.c1Title">Java Programlama Kursu Sertifikası</h3>
+                  <p data-i18n="cert.c1Desc">Nesne yönelimli programlama prensipleri ve Java uygulama geliştirme temelleri.</p>
+                </div>
+              </div>
+
+              <div class="cert-card">
+                <div class="cert-badge">B2</div>
+                <div>
+                  <h3 data-i18n="cert.c2Title">İngilizce Hazırlık Sertifikası (B2)</h3>
+                  <p data-i18n="cert.c2Desc">%100 İngilizce lisans eğitimi ve uluslararası teknik dokümantasyon okuma yetkinliği.</p>
+                </div>
+              </div>
+
+              <div class="ankara-goal-banner">
+                <div class="banner-icon" aria-hidden="true">☀</div>
+                <div>
+                  <strong data-i18n="cert.goalTitle">Sıradaki Adım: Ankara'da Yaz Stajı</strong>
+                  <p data-i18n="cert.goalDesc">
+                    Gerçek kullanıcıları olan yazılım projelerinde öğrenmeye, test etmeye ve ekip içinde sorumluluk almaya hazırım.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="iletisim" class="section contact-section" data-rail-label="İLETİŞİM" data-rail-value="TANIŞALIM">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="section-eyebrow" data-i18n="contact.eyebrow">İLETİŞİME GEÇİN</span>
+          <h2 class="contact-heading" data-i18n="contact.heading">
+            Ankara'da bir kahve eşliğinde veya çevrimiçi tanışalım.
+          </h2>
+          <p class="contact-sub" data-i18n="contact.sub">
+            Yaz stajı fırsatları, ekip projeleri veya yazılım mühendisliği üzerine sohbet etmek için bana dilediğiniz zaman yazabilirsiniz.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:busehasdemr@gmail.com" class="btn-tactile btn-tactile-warm">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z" />
+                <path d="M22 2 11 13" />
+              </svg>
+              <span data-i18n="contact.sendMail">E-posta Gönder</span>
+            </a>
+
+            <button type="button" class="btn-tactile btn-tactile-cream" id="footerCopyEmail" data-email="busehasdemr@gmail.com">
+              <span>busehasdemr@gmail.com</span>
+              <span class="copy-hint" id="footerCopyHint" data-i18n="hero.copyHint">Kopyala</span>
+            </button>
+
+            <a href="Busenur_Hasdemir_CV.pdf" target="_blank" rel="noopener" class="btn-tactile btn-tactile-cream">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="12" y1="18" x2="12" y2="12" />
+                <polyline points="9 15 12 18 15 15" />
+              </svg>
+              <span data-i18n="contact.downloadCv">Özgeçmişi İndir (PDF)</span>
+            </a>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://linkedin.com/in/busenurhasdemir" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/busenurhasdemir" target="_blank" rel="noopener">GitHub ↗</a>
+            <span aria-hidden="true">·</span>
+            <span data-i18n="contact.loc">Ankara / Muğla, Türkiye</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copy">© 2026 Busenur Hasdemir · Sade, sıcak ve özenle tasarlandı.</p>
+      <a href="#top" class="back-top" data-i18n="footer.top">Yukarı çık ↑</a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification for Email Copy -->
+  <div class="toast" id="copyToast" role="status" aria-live="polite" hidden>
+    <span data-i18n="toast.copied">E-posta adresi panoya kopyalandı!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
